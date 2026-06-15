@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作业与助教工作台 · 设计原型总览 — 深海圈</title>
+<link rel="stylesheet" href="./pc/assets/app.css">
+<style>
+  .hub{max-width:1080px;margin:0 auto;padding:48px 24px 80px}
+  .hub__h{font-size:30px;font-weight:700;color:var(--s-900);letter-spacing:.5px}
+  .hub__sub{font-size:15px;color:var(--s-500);margin-top:8px}
+  .hub__sec{font-size:13px;font-weight:700;color:var(--s-400);letter-spacing:1px;margin:40px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .pcard{display:block;background:#fff;border:1px solid var(--s-200);border-radius:12px;box-shadow:var(--shadow-sm);
+    padding:20px 22px;transition:.18s}
+  .pcard:hover{border-color:var(--primary);box-shadow:var(--shadow-md);transform:translateY(-1px)}
+  .pcard__no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--p-50);
+    color:var(--p-700);font-size:13px;font-weight:700}
+  .pcard__t{font-size:16px;font-weight:700;color:var(--s-900);display:flex;align-items:center;gap:10px}
+  .pcard__d{font-size:13px;color:var(--s-500);margin-top:8px;line-height:1.6}
+  .pcard__s{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .base{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 32px}
+  .base__i{display:flex;gap:10px;font-size:13px;color:var(--s-600);align-items:center}
+  .sw{width:16px;height:16px;border-radius:4px;border:1px solid rgba(0,0,0,.08);flex-shrink:0}
+  @media(max-width:760px){.grid,.base{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="hub">
+  <div class="hub__h">作业与助教工作台 · 设计原型</div>
+  <div class="hub__sub">深海圈（scys.com/deepsea/2001）· PC 端 · 在现有设计体系内 1:1 复刻并扩展</div>
+
+  <!-- 设计语言基线 -->
+  <div class="hub__sec">设计语言基线（取自仓库真实组件 + 线上核对）</div>
+  <div class="card card--bd card--pad">
+    <div class="base">
+      <div class="base__i"><span class="sw" style="background:#00A8A9"></span>强调青 primary-600 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#00A8A9</b></div>
+      <div class="base__i"><span class="sw" style="background:#0F172A"></span>标题 slate-900 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#0F172A</b></div>
+      <div class="base__i"><span class="sw" style="background:#3B82F6"></span>发帖图标 blue-500 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#3B82F6</b></div>
+      <div class="base__i"><span class="sw" style="background:#F97316"></span>获赞图标 orange-500 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#F97316</b></div>
+      <div class="base__i"><span class="sw" style="background:#64748B"></span>辅助 slate-500 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#64748B</b></div>
+      <div class="base__i"><span class="sw" style="background:#E2E8F0"></span>边框 slate-200 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#E2E8F0</b></div>
+      <div class="base__i"><span class="sw" style="background:#F2F3F5"></span>页面底 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#F2F3F5</b></div>
+      <div class="base__i"><span class="sw" style="background:#1E293B"></span>筛选激活 slate-800 <b style="margin-left:auto;color:var(--s-400);font-weight:500">#1E293B</b></div>
+    </div>
+    <div style="border-top:1px solid var(--s-100);margin:18px 0;height:0"></div>
+    <div style="font-size:13px;color:var(--s-600);line-height:2">
+      字体 PingFang SC ｜ 顶栏 64px 吸顶 · 内容 max-w-4xl 896 ｜ 卡片 white + slate-200 + 圆角 12/16 + 阴影 sm ｜ 按钮 主色填充 rounded-xl / 次要描边 rounded-lg ｜ Tab 14px·700·青色 2px 下划线 ｜ 状态小标：待提交·灰 / 待批改·琥珀 / 已完成·绿 ｜ 问答态：待回复·琥珀 / 已回复·绿
+    </div>
+  </div>
+
+  <!-- 页面清单 -->
+  <div class="hub__sec">页面清单（PC 端 · 10 项 · 含问答闭环）</div>
+  <div class="grid">
+
+    <a class="pcard" href="./pc/01-作业提交.html">
+      <div class="pcard__t"><span class="pcard__no">1</span>作业提交</div>
+      <div class="pcard__d">学生在阶段作业里填写并提交：作业标题 + 图文链接正文 + 可见性。</div>
+      <div class="pcard__s"><span class="tag tag--todo">待提交（编辑）</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/02-作业详情.html">
+      <div class="pcard__t"><span class="pcard__no">2</span>作业详情</div>
+      <div class="pcard__d">学生查看单份作业的<b>完整正文 + 助教批改反馈全文</b>。<span style="color:var(--primary);font-weight:700">详情页 · 从 ③ 作业 Tab 点入</span></div>
+      <div class="pcard__s"><span class="tag tag--done">已完成</span><span class="tag tag--pending">待批改</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/03-个人中心-作业tab.html">
+      <div class="pcard__t"><span class="pcard__no">3</span>个人中心 · 作业 Tab</div>
+      <div class="pcard__d">个人中心新增「作业」Tab，把「我提交的作业」排成列表（<b>仅摘要 + 状态</b>）。<span style="color:var(--primary);font-weight:700">列表页 · 点一份 → ② 作业详情</span></div>
+      <div class="pcard__s"><span class="tag tag--pending">待批改</span><span class="tag tag--done">已完成</span><span class="tag tag--todo">待提交</span><span class="tag tag--teal">空态</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/04-助教工作台-作业批改.html">
+      <div class="pcard__t"><span class="pcard__no">4</span>助教工作台 · 作业批改</div>
+      <div class="pcard__d">待批改 / 已批改双列表，卡片 + 右上角状态小标，进入批改入口。</div>
+      <div class="pcard__s"><span class="tag tag--pending">待批改</span><span class="tag tag--done">已批改</span><span class="tag tag--teal">空态</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/05-助教批改.html">
+      <div class="pcard__t"><span class="pcard__no">5</span>助教批改</div>
+      <div class="pcard__d">单栏纵向：上看学生作业原文，下填一次性批改反馈（文字 + 截图）。</div>
+      <div class="pcard__s"><span class="tag tag--pending">待批改（填写）</span><span class="tag tag--done">已批改（只读）</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/06-助教工作台-问答处理.html">
+      <div class="pcard__t"><span class="pcard__no">6</span>助教工作台 · 问答处理</div>
+      <div class="pcard__d">助教工作台第二个 Tab：来自课旁讨论的提问，待处理 / 已回复双列表 + 内联回复。</div>
+      <div class="pcard__s"><span class="tag tag--pending">待回复</span><span class="tag tag--done">已回复</span><span class="tag tag--teal">空态</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/07-助教入口卡片.html">
+      <div class="pcard__t"><span class="pcard__no">7</span>助教入口卡片</div>
+      <div class="pcard__d">导航区小卡片（仅助教可见，类似「续费」入口），点击进工作台。</div>
+      <div class="pcard__s"><span class="tag tag--teal">组件 · 含角标态</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/08-个人中心-问答tab.html">
+      <div class="pcard__t"><span class="pcard__no">8</span>个人中心 · 问答 Tab</div>
+      <div class="pcard__d">个人中心新增「问答」Tab，把「我的提问」排成列表（<b>仅摘要 + 状态</b>）。<span style="color:var(--primary);font-weight:700">列表页 · 点一条 → ⑨ 问答详情</span></div>
+      <div class="pcard__s"><span class="tag tag--pending">待回复</span><span class="tag tag--done">已回复</span><span class="tag tag--teal">空态</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/09-问答详情.html">
+      <div class="pcard__t"><span class="pcard__no">9</span>问答详情</div>
+      <div class="pcard__d">学员查看单条课旁提问 + <b>助教回复全文</b>（文字 + 截图），含已回复 / 待回复两态。<span style="color:var(--primary);font-weight:700">详情页 · 从 ⑧ 问答 Tab 点入</span></div>
+      <div class="pcard__s"><span class="tag tag--done">已回复</span><span class="tag tag--pending">待回复</span></div>
+    </a>
+
+    <a class="pcard" href="./pc/10-课旁讨论-提问.html">
+      <div class="pcard__t"><span class="pcard__no">10</span>课旁讨论 · 提问</div>
+      <div class="pcard__d">问答链路起点：学员在课程章节右侧「课旁讨论」提问（本节问答 + 提问框）。</div>
+      <div class="pcard__s"><span class="tag tag--pending">求助</span><span class="tag tag--done">已解决</span><span class="tag tag--teal">补充 · 精华</span></div>
+    </a>
+
+  </div>
+</div>
+
+</body>
+</html>

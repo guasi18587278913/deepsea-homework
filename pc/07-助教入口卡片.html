@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>助教工作台入口卡片 — 深海圈</title>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__in wrap-nav">
+    <a class="nav__brand" href="#">
+      <span class="nav__logo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span>
+      <span class="nav__name">深海圈</span>
+    </a>
+    <span class="nav__dot">·</span>
+    <button class="nav__circle">AI 编程 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+    <nav class="nav__tabs">
+      <a class="nav__tab is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>交流区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>课程专区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>作品墙</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>成员</a>
+    </nav>
+    <div class="nav__right">
+      <button class="nav__ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>AI 问答</button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+      <span class="av av--nav grad-amber">海</span>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap-nav" style="padding-top:32px">
+    <h1 style="font-size:24px;font-weight:700;color:var(--s-900)">助教工作台 · 入口卡片</h1>
+    <p class="muted" style="font-size:14px;margin-top:6px;margin-bottom:24px">导航区一个小卡片（类似「续费」入口），<b style="color:var(--s-600)">仅助教身份可见</b>，点击进入独立的助教工作台页面。</p>
+
+    <!-- 位置示意：右栏（复刻交流区右侧栏布局） -->
+    <div style="display:flex;gap:24px;align-items:flex-start">
+
+      <!-- 左：正文占位（示意） -->
+      <div style="flex:1;min-width:0">
+        <div class="card" style="padding:18px 20px;margin-bottom:14px">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="av av--36 grad-blue">我</span>
+            <span class="muted" style="font-size:14px">点击发新帖…</span>
+          </div>
+        </div>
+        <div class="card" style="padding:0">
+          <div style="padding:18px 20px;border-bottom:1px solid var(--s-100)">
+            <div style="height:12px;width:60%;background:var(--s-100);border-radius:6px"></div>
+            <div style="height:10px;width:90%;background:var(--s-50);border-radius:6px;margin-top:12px"></div>
+            <div style="height:10px;width:80%;background:var(--s-50);border-radius:6px;margin-top:8px"></div>
+          </div>
+          <div style="padding:18px 20px">
+            <div style="height:12px;width:50%;background:var(--s-100);border-radius:6px"></div>
+            <div style="height:10px;width:88%;background:var(--s-50);border-radius:6px;margin-top:12px"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右：侧栏（含 AI 问答卡 + 助教工作台入口卡） -->
+      <aside style="width:340px;flex-shrink:0;display:flex;flex-direction:column;gap:14px">
+
+        <!-- AI 问答卡（示意，原有） -->
+        <div class="card" style="padding:14px 16px;display:flex;align-items:center;gap:12px">
+          <span style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#fb7185,#e11d48);display:grid;place-items:center;flex-shrink:0;color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></span>
+          <div style="min-width:0">
+            <div style="font-size:15px;font-weight:700;color:var(--s-900)">AI 问答</div>
+            <div style="font-size:12px;color:var(--s-500);margin-top:3px">让亦仁、刘小排解答你的困惑</div>
+          </div>
+          <span class="entry__arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+
+        <!-- ★ 助教工作台入口卡（本期新增） -->
+        <a class="entry" style="width:100%">
+          <span class="entry__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+          <div style="min-width:0">
+            <div class="entry__t">助教工作台 <span class="entry__n">5</span></div>
+            <div class="entry__d">批改作业 · 处理问答</div>
+          </div>
+          <span class="entry__arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </a>
+
+      </aside>
+    </div>
+
+    <!-- 单独展示两态 -->
+    <div class="statelabel">单独展示 · 默认态 / 有待批改角标</div>
+    <div style="display:flex;gap:24px;flex-wrap:wrap">
+      <a class="entry">
+        <span class="entry__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+        <div style="min-width:0">
+          <div class="entry__t">助教工作台</div>
+          <div class="entry__d">批改作业 · 处理问答</div>
+        </div>
+        <span class="entry__arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+      </a>
+      <a class="entry">
+        <span class="entry__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+        <div style="min-width:0">
+          <div class="entry__t">助教工作台 <span class="entry__n">5</span></div>
+          <div class="entry__d">5 份作业待批改</div>
+        </div>
+        <span class="entry__arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+      </a>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>

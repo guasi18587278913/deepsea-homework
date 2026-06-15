@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>提交作业 — 深海圈</title>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__in wrap-nav">
+    <a class="nav__brand" href="#">
+      <span class="nav__logo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span>
+      <span class="nav__name">深海圈</span>
+    </a>
+    <span class="nav__dot">·</span>
+    <button class="nav__circle">AI 编程 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+    <nav class="nav__tabs">
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>交流区</a>
+      <a class="nav__tab is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>课程专区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>作品墙</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>成员</a>
+    </nav>
+    <div class="nav__right">
+      <button class="nav__ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>AI 问答</button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+      <span class="av av--nav grad-teal">陈</span>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap" style="max-width:768px;padding-top:8px">
+
+    <div class="pagehead">
+      <a class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>返回阶段</a>
+      <span class="crumb">/</span>
+      <span class="muted" style="font-size:14px">能上线·核心功能 — 阶段作业</span>
+    </div>
+
+    <h1 style="font-size:24px;font-weight:700;color:var(--s-900);margin-bottom:6px">提交作业</h1>
+    <p class="muted" style="font-size:14px;margin-bottom:20px">用文案、图片和链接交付你的成果，提交后将推送助教批改。</p>
+
+    <!-- 作业要求 -->
+    <div class="card card--bd card--pad" style="margin-bottom:16px;background:var(--p-50);border-color:var(--p-100)">
+      <div style="display:flex;gap:10px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#007E7F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;flex-shrink:0"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <div>
+          <div style="font-size:15px;font-weight:700;color:#005455">作业要求 · 用 AI 编程做一个能跑通的待办小程序</div>
+          <div style="font-size:13px;color:#007E7F;line-height:1.7;margin-top:6px">完成一个可运行的待办小工具（支持新增 / 完成 / 删除即可），用一段话说明你的思路与踩坑，并附上运行截图或可访问的作品链接。本作业为可选，不影响阶段解锁。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 表单 -->
+    <form class="card card--bd card--pad" onsubmit="return false">
+      <div class="field">
+        <label class="field__label">作业标题 <span class="req">*</span></label>
+        <input class="input" placeholder="给你的作业起个标题，例如：我的第一个待办小程序" value="我做了一个能跑通的待办小程序，记录踩坑">
+      </div>
+
+      <div class="field">
+        <label class="field__label">提交内容 <span class="req">*</span></label>
+        <div class="editor">
+          <div class="editor__bar">
+            <button class="editor__btn" title="图片"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></button>
+            <button class="editor__btn" title="加粗"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12a4 4 0 0 0 0-8H6v8"/><path d="M15 20a4 4 0 0 0 0-8H6v8Z"/></svg></button>
+            <button class="editor__btn" title="有序列表"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="21" y1="6" y2="6"/><line x1="10" x2="21" y1="12" y2="12"/><line x1="10" x2="21" y1="18" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></button>
+            <button class="editor__btn" title="无序列表"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg></button>
+            <span class="editor__sep"></span>
+            <button class="editor__btn" title="链接"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+          </div>
+          <div class="editor__area">这是我跟着第二岛做出来的第一个能完整跑通的小工具：支持新增 / 勾选完成 / 删除，数据存在 localStorage，刷新不丢。<br><br>过程中卡在「勾选完成后列表不刷新」，后来用事件代理 + 重新渲染解决了。下面是运行截图：</div>
+        </div>
+        <div class="uploader" style="margin-top:12px">
+          <div class="uploader__item"><div class="imgph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div><button class="uploader__del"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+          <div class="uploader__item"><div class="imgph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div><button class="uploader__del"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+          <button class="uploader__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>图片</button>
+        </div>
+        <div class="field__hint">支持文案、图片与链接；不支持上传附件。</div>
+      </div>
+
+      <div class="field">
+        <label class="field__label">作品链接 <span class="muted" style="font-weight:400">（选填）</span></label>
+        <input class="input" placeholder="粘贴可访问的作品链接，如部署地址 / 原型链接" value="https://todo-demo.example.com">
+      </div>
+
+      <div class="field" style="margin-bottom:8px">
+        <label class="field__label">可见性 <span class="req">*</span></label>
+        <div class="vis">
+          <div class="vis__opt is-on">
+            <span class="vis__radio"></span>
+            <div>
+              <div class="vis__t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>仅自己可见</div>
+              <div class="vis__d">只有你和助教能看到（默认）</div>
+            </div>
+          </div>
+          <div class="vis__opt">
+            <span class="vis__radio"></span>
+            <div>
+              <div class="vis__t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>公开</div>
+              <div class="vis__d">圈友可在你的个人主页「作业」看到</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <!-- 底部操作 -->
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px">
+      <span class="meta"><span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>提交后将推送助教批改，批改仅一次</span></span>
+      <div style="display:flex;gap:12px">
+        <button class="btn btn--secondary" style="padding:10px 20px">存草稿</button>
+        <button class="btn btn--primary">提交作业</button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>

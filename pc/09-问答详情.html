@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>问答详情 — 深海圈</title>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__in wrap-nav">
+    <a class="nav__brand" href="#">
+      <span class="nav__logo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span>
+      <span class="nav__name">深海圈</span>
+    </a>
+    <span class="nav__dot">·</span>
+    <button class="nav__circle">AI 编程 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+    <nav class="nav__tabs">
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>交流区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>课程专区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>作品墙</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>成员</a>
+    </nav>
+    <div class="nav__right">
+      <button class="nav__ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>AI 问答</button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+      <span class="av av--nav grad-teal">陈</span>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap" style="max-width:768px">
+
+    <div class="pagehead">
+      <a class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>返回我的问答</a>
+    </div>
+
+    <!-- ====== 已回复态（含助教回复） ====== -->
+    <article class="acard">
+      <div class="acard__head">
+        <div style="min-width:0">
+          <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>能上线·核心功能 · 第 3 节 数据持久化 — 课旁提问</div>
+          <h3 class="acard__title" style="-webkit-line-clamp:unset;white-space:normal">localStorage 存的数据，换个浏览器就没了，正常吗？怎么让数据跟着人走？</h3>
+        </div>
+        <span class="tag tag--done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>已回复</span>
+      </div>
+      <div class="meta" style="margin-top:10px">
+        <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 2026-06-08 16:12</span>
+        <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>课旁讨论 · 本节问答</span>
+      </div>
+      <div style="font-size:15px;line-height:1.85;color:var(--s-700);margin-top:16px">
+        跟着第 3 节做完，把待办存进了 localStorage，刷新确实不丢了 🎉。但我换了个浏览器打开，数据就全没了，换台电脑也是空的。<br><br>这正常吗？如果想让数据跟着我的账号走、换设备也能看到，是不是必须上后端？现在这个阶段需要管吗？
+      </div>
+      <div class="acard__thumbs" style="margin-top:16px">
+        <div class="acard__thumb" style="width:120px;height:90px"><div class="imgph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div></div>
+      </div>
+      <a class="linkcard" style="margin-top:16px">
+        <span class="linkcard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><path d="M12 16h.01"/></svg></span>
+        <div style="min-width:0">
+          <div class="linkcard__t">回到该节 · 能上线·核心功能 / 第 3 节 数据持久化</div>
+          <div class="linkcard__u">在课旁讨论里查看完整问答串</div>
+        </div>
+      </a>
+    </article>
+
+    <!-- 助教回复 -->
+    <div class="fb" style="margin-top:16px">
+      <div class="fb__head">
+        <span class="av av--36 grad-amber">海</span>
+        <div class="fb__who">海图助教 <span class="fb__role"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>助教</span></div>
+        <span class="fb__time">2026-06-08 18:40 回复</span>
+      </div>
+      <div class="fb__text">正常的 👍 localStorage 是绑在「这台设备 + 这个浏览器」上的，换浏览器、换电脑自然读不到，不是你写错了。<br><br>想让数据跟着人走，需要把数据存到「云端 + 账号」——也就是接后端 / 云数据库。但这个阶段先不用急：第 3 岛「能收钱·用户与交易」会专门讲账号体系和云端存储，到那时再把本地版升级成云端版正好。现在把本地这版的体验打磨顺，已经很扎实了。</div>
+    </div>
+
+    <!-- ====== 待回复态 ====== -->
+    <div class="statelabel">状态 · 待回复</div>
+
+    <article class="acard">
+      <div class="acard__head">
+        <div style="min-width:0">
+          <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>启航·初体验 · 第 1 节 搭好开发环境 — 课旁提问</div>
+          <h3 class="acard__title" style="-webkit-line-clamp:unset;white-space:normal">Mac 终端跑 node -v 一直报 command not found，但我装过 Node 了</h3>
+        </div>
+        <span class="tag tag--pending"><span class="dot"></span>待回复</span>
+      </div>
+      <div class="meta" style="margin-top:10px">
+        <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 2026-06-09 09:30</span>
+        <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>课旁讨论 · 本节问答</span>
+      </div>
+      <div style="font-size:15px;line-height:1.85;color:var(--s-700);margin-top:16px">
+        按教程从官网下了 Node 安装包装好了，但在终端里跑 <code style="background:var(--s-100);padding:2px 6px;border-radius:4px;font-size:13px">node -v</code> 一直报 <code style="background:var(--s-100);padding:2px 6px;border-radius:4px;font-size:13px">command not found: node</code>。重启终端也没用，是不是 PATH 没配好？该怎么检查？
+      </div>
+      <a class="linkcard" style="margin-top:16px">
+        <span class="linkcard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><path d="M12 16h.01"/></svg></span>
+        <div style="min-width:0">
+          <div class="linkcard__t">回到该节 · 启航·初体验 / 第 1 节 搭好开发环境</div>
+          <div class="linkcard__u">在课旁讨论里查看完整问答串</div>
+        </div>
+      </a>
+    </article>
+
+    <div class="waiting" style="margin-top:16px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      已提交提问，助教正在看。回复后会在这里显示，也会在个人中心「问答」里提醒你。
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>

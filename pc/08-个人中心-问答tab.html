@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人中心 · 问答 — 深海圈</title>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+
+<!-- ===== 顶栏（复刻 CommunityHomeHeader） ===== -->
+<header class="nav">
+  <div class="nav__in wrap-nav">
+    <a class="nav__brand" href="#">
+      <span class="nav__logo"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span>
+      <span class="nav__name">深海圈</span>
+    </a>
+    <span class="nav__dot">·</span>
+    <button class="nav__circle">AI 编程 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+    <nav class="nav__tabs">
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>交流区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>课程专区</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>作品墙</a>
+      <a class="nav__tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>成员</a>
+    </nav>
+    <div class="nav__right">
+      <button class="nav__ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>AI 问答</button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <button class="nav__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+      <span class="av av--nav grad-teal">陈</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 内容（max-w-4xl 896） ===== -->
+<main class="page">
+  <div class="wrap" style="padding-top:32px">
+
+    <!-- 资料卡 -->
+    <section class="profile">
+      <span class="av av--lg"><span class="av__inner grad-teal">陈</span></span>
+      <div class="profile__body">
+        <div class="profile__name">陈一帆</div>
+        <div class="profile__bio">在深海圈跟着学用 AI 做能上线的小产品。记录每个阶段的作业与踩坑。</div>
+        <div class="profile__stats">
+          <span class="profile__stat"><svg class="ico-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span class="lbl">发帖</span> <b>8</b></span>
+          <span class="profile__stat"><svg class="ico-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg><span class="lbl">获赞</span> <b>36</b></span>
+          <span class="profile__stat"><svg class="ico-teal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg><span class="lbl">锚点</span> <b>5</b></span>
+        </div>
+      </div>
+      <button class="btn btn--secondary profile__edit">编辑资料</button>
+    </section>
+
+    <!-- Tab：帖子 / 收藏 / 作业 / 问答（新增，选中） -->
+    <nav class="tabs" style="margin-top:32px">
+      <button class="tab">帖子<span class="tab__count">8</span></button>
+      <button class="tab">收藏<span class="tab__count">3</span></button>
+      <button class="tab">作业<span class="tab__count">5</span></button>
+      <button class="tab is-active">问答<span class="tab__count">4</span></button>
+    </nav>
+
+    <!-- 问答卡列表 -->
+    <div class="list" style="margin-top:20px">
+
+      <!-- 已回复 -->
+      <article class="acard acard--link">
+        <div class="acard__head">
+          <div style="min-width:0">
+            <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>能上线·核心功能 · 第 3 节 数据持久化 — 课旁提问</div>
+            <h3 class="acard__title">localStorage 存的数据，换个浏览器就没了，正常吗？</h3>
+          </div>
+          <span class="tag tag--done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>已回复</span>
+        </div>
+        <p class="acard__excerpt">跟着第 3 节做完，把待办存进了 localStorage，刷新不丢了。但换个浏览器、换台电脑数据就全没了。想让数据跟着账号走，是不是必须上后端？现在这个阶段需要管吗？</p>
+        <div class="acard__foot">
+          <div class="meta">
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 06-08 16:12</span>
+            <span class="meta__i meta__i--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>海图助教已回复</span>
+          </div>
+          <span class="acard__more">查看详情<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 待回复 -->
+      <article class="acard acard--link">
+        <div class="acard__head">
+          <div style="min-width:0">
+            <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>启航·初体验 · 第 1 节 搭好开发环境 — 课旁提问</div>
+            <h3 class="acard__title">Mac 终端跑 node -v 一直报 command not found，但我装过 Node 了</h3>
+          </div>
+          <span class="tag tag--pending"><span class="dot"></span>待回复</span>
+        </div>
+        <p class="acard__excerpt">从官网下了 Node 安装包装好了，但终端里跑 node -v 一直报 command not found，重启终端也没用，是不是 PATH 没配好？该怎么检查？</p>
+        <div class="acard__foot">
+          <div class="meta">
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 06-09 09:30</span>
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>排队中，助教会尽快回复</span>
+          </div>
+          <span class="acard__more">查看详情<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 已回复 -->
+      <article class="acard acard--link">
+        <div class="acard__head">
+          <div style="min-width:0">
+            <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>能上线·核心功能 · 第 5 节 部署上线 — 课旁提问</div>
+            <h3 class="acard__title">部署到 Vercel 构建一直失败，报 Module not found，本地却是好的</h3>
+          </div>
+          <span class="tag tag--done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>已回复</span>
+        </div>
+        <p class="acard__excerpt">跟着做部署到 Vercel，构建一直失败，报 "Module not found"，但本地 npm run dev 完全正常。日志贴在下面了，help！</p>
+        <div class="acard__foot">
+          <div class="meta">
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 06-06 21:48</span>
+            <span class="meta__i meta__i--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>海图助教已回复</span>
+          </div>
+          <span class="acard__more">查看详情<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+      </article>
+
+      <!-- 待回复 -->
+      <article class="acard acard--link">
+        <div class="acard__head">
+          <div style="min-width:0">
+            <div class="acard__stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/></svg>能收钱·用户与交易 · 第 2 节 设计第一个付费点 — 课旁提问</div>
+            <h3 class="acard__title">想做按次收费，怎么防止用户一直刷免费额度？</h3>
+          </div>
+          <span class="tag tag--pending"><span class="dot"></span>待回复</span>
+        </div>
+        <p class="acard__excerpt">我想给工具做「免费版每天 3 次、付费无限」，但不知道在没有账号体系的情况下怎么挡住用户清缓存重刷，求一个最小可行的思路。</p>
+        <div class="acard__foot">
+          <div class="meta">
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>提问于 06-09 11:05</span>
+            <span class="meta__i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>排队中，助教会尽快回复</span>
+          </div>
+          <span class="acard__more">查看详情<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ====== 同页 · 空态 ====== -->
+    <div class="statelabel">状态 · 空态（暂无问答）</div>
+    <div class="empty">
+      <div class="empty__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><path d="M12 16h.01"/></svg></div>
+      <div class="empty__title">还没有提过问</div>
+      <div class="empty__desc">学习时遇到卡点，在课程章节右侧的「课旁讨论」里直接提问，助教会来回复，回复都会汇总到这里</div>
+      <button class="btn btn--secondary btn--pill" style="padding:12px 40px">前往学习地图</button>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
